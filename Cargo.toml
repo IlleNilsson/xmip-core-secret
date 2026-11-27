@@ -1,11 +1,11 @@
 [package]
 name = "xmip-core-secret"
-version = "0.1.0"
-edition = "2024"
-license = "AGPL-3.0-or-later"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
 repository = "https://github.com/IlleNilsson/xmip-core-secret"
 description = "The key home: data keys wrapped under a named key-encryption key, AES-256-GCM sealing and the keyed hash, once (ADR-0063)."
-publish = false
+publish.workspace = true
 
 [lib]
 # A host crate: the technologies mount beside this source (ADR-0049).
