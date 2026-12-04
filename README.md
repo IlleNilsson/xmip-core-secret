@@ -119,4 +119,4 @@ access list on Windows); a file is replaced whole and created never over one,
 no written file left beside it; a crash after the bytes are written and
 before the switch leaves the file as it was. Run on Windows and on Linux.
 The workflow is manual-only and calls the versioned shared workflow at
-`IlleNilsson/.github@v1`.
+`xmip-io/.github@v1`.

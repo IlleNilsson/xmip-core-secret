@@ -3,7 +3,7 @@ name = "xmip-core-secret"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
-repository = "https://github.com/IlleNilsson/xmip-core-secret"
+repository = "https://github.com/xmip-io/xmip-core-secret"
 description = "The key home: data keys wrapped under a named key-encryption key, AES-256-GCM sealing and the keyed hash, once (ADR-0063)."
 publish.workspace = true
 
